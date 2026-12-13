@@ -1,1 +1,177 @@
-https://t.me/crmpsizzle
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINT RUSSIA — Криминальная Россия на твой телефон</title>
+<style>
+:root{--bg-dark:#0b0e14;--card-bg:rgba(18,22,31,0.92);--accent:#00e699;--accent-hover:#00c482;--accent-glow:rgba(0,230,153,0.35);--text-main:#ffffff;--text-muted:#9aa4b8;--border:rgba(255,255,255,0.1)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif}
+body{background-color:var(--bg-dark);color:var(--text-main);min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;position:relative}
+.bg-layer{position:fixed;inset:0;background:radial-gradient(circle at 20% 30%,rgba(0,230,153,0.18),transparent 50%),radial-gradient(circle at 80% 70%,rgba(15,23,42,0.92),#0b0e14 85%);z-index:-1}
+header{width:100%;max-width:1280px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:20px;cursor:pointer}
+.logo-badge{background:var(--accent);color:#051b11;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:800}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav a{color:var(--text-muted);text-decoration:none;font-size:14px;font-weight:600;cursor:pointer}
+nav a:hover,nav a.active{color:#fff}
+.btn-donate-nav{background:var(--accent);color:#051b11;border:none;padding:12px 24px;border-radius:10px;font-weight:800;font-size:13px;text-transform:uppercase;cursor:pointer;box-shadow:0 0 20px var(--accent-glow)}
+.page-section{display:none;flex:1;width:100%;max-width:1280px;margin:0 auto;padding:30px 24px 60px}
+.page-section.active{display:flex}
+.hero{flex-direction:column;justify-content:center;align-items:flex-start}
+.pill-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1px solid var(--border);padding:6px 14px;border-radius:50px;font-size:12px;font-weight:700;text-transform:uppercase;margin-bottom:18px}
+.pill-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 10px var(--accent)}
+.hero-title{font-size:clamp(46px,8vw,92px);font-weight:900;line-height:0.95;text-transform:uppercase;margin-bottom:20px}
+.hero-title span{display:block;color:var(--accent);text-shadow:0 0 35px var(--accent-glow)}
+.hero-subtitle{font-size:clamp(16px,2.2vw,20px);color:#d1d8e6;max-width:540px;line-height:1.5;margin-bottom:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:40px}
+.btn-primary{background:var(--accent);color:#051b11;padding:18px 34px;border-radius:12px;font-weight:800;font-size:15px;text-transform:uppercase;border:none;cursor:pointer;box-shadow:0 8px 25px var(--accent-glow)}
+.btn-secondary{background:rgba(255,255,255,0.07);color:#fff;padding:18px 28px;border-radius:12px;font-weight:700;font-size:14px;border:1px solid var(--border);cursor:pointer}
+.quick-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;width:100%;max-width:820px}
+.q-card{background:var(--card-bg);border:1px solid var(--border);padding:18px 20px;border-radius:14px;color:#fff;cursor:pointer}
+.q-card:hover{border-color:var(--accent)}
+.q-card h4{font-size:15px;margin-bottom:4px;color:var(--accent)}
+.q-card p{font-size:12px;color:var(--text-muted)}
+.donate-layout{display:grid;grid-template-columns:1fr 440px;gap:40px;align-items:center;width:100%}
+.donate-info h2{font-size:clamp(36px,5vw,60px);font-weight:900;line-height:1;text-transform:uppercase;margin:12px 0 18px}
+.donate-info h2 span{display:block;color:var(--accent)}
+.donate-info p{color:var(--text-muted);font-size:15px;line-height:1.6;max-width:440px;margin-bottom:28px}
+.bc-coin{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#34ffb8,#009966);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 40px var(--accent-glow);margin-bottom:28px;border:3px solid rgba(255,255,255,0.25)}
+.bc-coin strong{font-size:32px;font-weight:900;color:#041c12;line-height:1}
+.bc-coin span{font-size:9px;font-weight:800;color:#041c12;text-transform:uppercase}
+.back-link{color:var(--text-muted);font-size:14px;font-weight:600;cursor:pointer}
+.donate-box{background:var(--card-bg);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,0.5)}
+.donate-box-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+.donate-box-header h3{font-size:22px;font-weight:900;text-transform:uppercase;line-height:1.1}
+.rate-badge{background:rgba(0,230,153,0.12);border:1px solid rgba(0,230,153,0.3);color:var(--accent);padding:6px 10px;border-radius:8px;font-size:11px;font-weight:700;text-align:right}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:12px;color:var(--text-muted);margin-bottom:6px;font-weight:600}
+.form-control{width:100%;background:rgba(255,255,255,0.06);border:1px solid var(--border);color:#fff;padding:13px 14px;border-radius:10px;font-size:14px;font-weight:600;outline:none}
+.form-control:focus{border-color:var(--accent)}
+select.form-control option{background:#12161f;color:#fff}
+.preset-btns{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.preset-btn{background:rgba(255,255,255,0.07);border:1px solid var(--border);color:#fff;padding:9px 0;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer}
+.preset-btn.active{background:var(--accent);color:#051b11;border-color:var(--accent)}
+.pay-method-card{background:rgba(0,230,153,0.08);border:1px solid rgba(0,230,153,0.35);border-radius:12px;padding:14px;margin-bottom:18px}
+.pay-method-title{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:4px}
+.rec-tag{background:var(--accent);color:#051b11;font-size:10px;font-weight:800;padding:2px 7px;border-radius:4px}
+.pay-method-desc{font-size:11px;color:var(--text-muted);line-height:1.4}
+.total-box{display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,0.3);padding:14px 16px;border-radius:12px;margin-bottom:16px}
+.total-box span{font-size:12px;color:var(--text-muted)}
+.total-box strong{font-size:22px;font-weight:900;color:var(--accent)}
+.btn-pay{width:100%;background:var(--accent);color:#051b11;border:none;padding:16px;border-radius:12px;font-size:15px;font-weight:900;text-transform:uppercase;cursor:pointer;box-shadow:0 6px 20px var(--accent-glow)}
+.marquee-wrap{background:var(--accent);color:#051b11;padding:10px 0;overflow:hidden;white-space:nowrap;font-weight:900;font-size:13px;text-transform:uppercase}
+@media(max-width:900px){.donate-layout{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}header{justify-content:center;text-align:center}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="bg-layer"></div>
+<header>
+<div class="logo" onclick="showPage('home')"><span class="logo-badge">CRMP</span>MINT RUSSIA</div>
+<nav>
+<a id="nav-home" class="active" onclick="showPage('home')">Главная</a>
+<a href="#" data-tg="crmpmint" target="_blank">Скачать</a>
+<a href="#" data-tg="forummint" target="_blank">Форум</a>
+<a href="#" data-tg="beseda_mint" target="_blank">Чат игроков</a>
+<a href="#" data-tg="crmpmint" target="_blank">Telegram</a>
+</nav>
+<button class="btn-donate-nav" onclick="showPage('donate')">Донат ↗</button>
+</header>
+<section id="page-home" class="page-section hero active">
+<div class="pill-tag"><span class="pill-dot"></span>Ролевая онлайн-игра</div>
+<h1 class="hero-title">MINT<span>RUSSIA</span></h1>
+<p class="hero-subtitle">Криминальная Россия на твой телефон! Скачивай лаунчер в нашем Telegram-канале по закреплённому сообщению, забирай бонус и начинай игру.</p>
+<div class="hero-actions">
+<a href="#" data-tg="crmpmint" target="_blank" class="btn-primary" style="text-decoration:none;display:inline-block">Скачать лаунчер ↗</a>
+<button onclick="showPage('donate')" class="btn-secondary">Пополнить баланс (BC)</button>
+</div>
+<div class="quick-links">
+<a href="#" data-tg="crmpmint" target="_blank" class="q-card" style="text-decoration:none;display:block"><h4>Telegram-канал ↗</h4><p>Файл лаунчера в закрепе, новости и промокоды</p></a>
+<a href="#" data-tg="beseda_mint" target="_blank" class="q-card" style="text-decoration:none;display:block"><h4>Чат игроков ↗</h4><p>Общение, поиск семьи и помощь от игроков</p></a>
+<a href="#" data-tg="forummint" target="_blank" class="q-card" style="text-decoration:none;display:block"><h4>Форум проекта ↗</h4><p>Заявки на лидерку, админку и жалобы</p></a>
+</div>
+</section>
+<section id="page-donate" class="page-section">
+<div class="donate-layout">
+<div class="donate-info">
+<div class="pill-tag"><span class="pill-dot"></span>Пополнение • MINT RUSSIA</div>
+<h2>ПОПОЛНЕНИЕ<span>БАЛАНСА</span></h2>
+<p>Укажи сервер, свой игровой никнейм и сумму пополнения. После нажатия кнопки откроется чат в Telegram для получения реквизитов и выдачи BC.</p>
+<div class="bc-coin"><strong>BC</strong><span>Игровой баланс</span></div>
+<div class="back-link" onclick="showPage('home')">← На главную</div>
+</div>
+<div class="donate-box">
+<div class="donate-box-header">
+<h3>Пополнение<br>счёта</h3>
+<div class="rate-badge">Курс:<br>Сумма − 1 BC</div>
+</div>
+<div class="form-row">
+<div class="form-group" style="margin-bottom:0"><label>Сервер</label><select id="server-select" class="form-control"><option value="MINT #1">MINT #1</option></select></div>
+<div class="form-group" style="margin-bottom:0"><label>Имя_Фамилия</label><input type="text" id="nickname-input" class="form-control" placeholder="Ivan_Ivanov" oninput="updatePayLink()"></div>
+</div>
+<div class="form-group"><label>Сумма пополнения, ₽ (минимум 2 ₽)</label><input type="number" id="amount-input" class="form-control" value="150" min="2" oninput="calculateBC()">
+<div class="preset-btns">
+<button type="button" class="preset-btn" onclick="setAmount(80,this)">80 ₽</button>
+<button type="button" class="preset-btn active" onclick="setAmount(150,this)">150 ₽</button>
+<button type="button" class="preset-btn" onclick="setAmount(300,this)">300 ₽</button>
+<button type="button" class="preset-btn" onclick="setAmount(500,this)">500 ₽</button>
+</div>
+</div>
+<div class="pay-method-card">
+<div class="pay-method-title"><span>Перевод по реквизитам (СБП / Карта)</span><span class="rec-tag">БЫСТРО</span></div>
+<div class="pay-method-desc">Переход в личные сообщения Telegram для получения реквизитов. После отправки чека BC начисляются на аккаунт.</div>
+</div>
+<div class="total-box">
+<div><span>На счёт</span><br><strong style="color:#fff;font-size:15px">Баланс игры</strong></div>
+<strong id="bc-result">149 BC</strong>
+</div>
+<a id="pay-link-btn" href="#" target="_blank" onclick="return checkPayForm()" class="btn-pay" style="display:block;text-align:center;text-decoration:none">Оплатить ↗</a>
+</div>
+</div>
+</section>
+<div class="marquee-wrap">✦ MINT RUSSIA — КРИМИНАЛЬНАЯ РОССИЯ НА ТВОЙ ТЕЛЕФОН ✦ СКАЧИВАЙ ЛАУНЧЕР В TELEGRAM ✦ БОНУС НА СТАРТЕ ✦ ЗАЛЕТАЙ НА СЕРВЕР ✦</div>
+<script>
+var tgBase = 'tg://resolve?domain=';
+document.querySelectorAll('[data-tg]').forEach(function(el) {
+    el.href = tgBase + el.getAttribute('data-tg');
+});
+function showPage(page){
+document.getElementById('page-home').classList.remove('active');
+document.getElementById('page-donate').classList.remove('active');
+document.getElementById('nav-home').classList.remove('active');
+if(page==='donate'){document.getElementById('page-donate').classList.add('active');updatePayLink()}
+else{document.getElementById('page-home').classList.add('active');document.getElementById('nav-home').classList.add('active')}
+window.scrollTo(0,0);
+}
+function calculateBC(){
+var rub=parseInt(document.getElementById('amount-input').value)||0;
+var bc=rub>1?rub-1:0;
+document.getElementById('bc-result').innerText=bc+' BC';
+updatePayLink();
+}
+function setAmount(val,btn){
+document.getElementById('amount-input').value=val;
+document.querySelectorAll('.preset-btn').forEach(function(b){b.classList.remove('active')});
+btn.classList.add('active');
+calculateBC();
+}
+function updatePayLink(){
+var server=document.getElementById('server-select').value;
+var nick=document.getElementById('nickname-input').value.trim()||'Не_указан';
+var rub=parseInt(document.getElementById('amount-input').value)||0;
+var bc=rub>1?rub-1:0;
+var msg='Привет! Хочу задонатить на MINT RUSSIA.\nСервер: '+server+'\nНик: '+nick+'\nСумма: '+rub+' ₽ (к выдаче: '+bc+' BC)\nСкинь, пожалуйста, реквизиты для оплаты.';
+document.getElementById('pay-link-btn').href = tgBase + 'tlizzov&text=' + encodeURIComponent(msg);
+}
+function checkPayForm(){
+var nick=document.getElementById('nickname-input').value.trim();
+var rub=parseInt(document.getElementById('amount-input').value)||0;
+if(!nick){alert('Пожалуйста, введи свой игровой никнейм (Имя_Фамилия)!');return false}
+if(rub<2){alert('Минимальная сумма пополнения — 2 ₽');return false}
+updatePayLink();
+return true;
+}
+</script>
+</body>
+</html>
